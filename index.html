@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ardent 7 | World's Most Powerful AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.7.1/dist/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="logo-loader">
+                <svg viewBox="0 0 100 100" width="100" height="100">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#00f3ff" stroke-width="2" />
+                    <circle cx="50" cy="50" r="35" fill="none" stroke="#ff00c8" stroke-width="2" />
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="#00ff9d" stroke-width="2" />
+                    <circle cx="50" cy="50" r="15" fill="none" stroke="#ffcc00" stroke-width="2" />
+                </svg>
+            </div>
+            <p class="loading-text">INITIALIZING ARDENT 7</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" style="opacity: 0;">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" width="40" height="40">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#00f3ff" stroke-width="2" />
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="#ff00c8" stroke-width="2" />
+                        <circle cx="50" cy="50" r="25" fill="none" stroke="#00ff9d" stroke-width="2" />
+                        <circle cx="50" cy="50" r="15" fill="none" stroke="#ffcc00" stroke-width="2" />
+                    </svg>
+                </div>
+                <span class="logo-text">ARDENT<span class="highlight">7</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#technology">TECH</a>
+                <a href="#capabilities">CAPABILITIES</a>
+                <a href="#demo">DEMO</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <div class="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div id="three-canvas" class="three-canvas"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">THE WORLD'S</span>
+                    <span class="title-line">MOST POWERFUL</span>
+                    <span class="title-line highlight">AI SYSTEM</span>
+                </h1>
+                <div class="context-display">
+                    <div class="context-value">4,000,000</div>
+                    <div class="context-label">TOKEN CONTEXT WINDOW</div>
+                    <div class="context-description">Unprecedented processing capability</div>
+                </div>
+                <button class="cta-button">EXPERIENCE THE FUTURE</button>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">REVOLUTIONARY<br>ARCHITECTURE</h2>
+                        <p class="about-description">
+                            Ardent 7 represents a paradigm shift in artificial intelligence. With a massive 4 million token context window, 
+                            it can process, understand, and generate human-like responses to unprecedentedly complex and lengthy inputs. 
+                            Unlike traditional models with limited memory, Ardent 7 maintains coherence and relevance across extensive interactions.
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">4M</div>
+                                <div class="stat-label">Token Context</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">99.9%</div>
+                                <div class="stat-label">Accuracy</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">∞</div>
+                                <div class="stat-label">Possibilities</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="neural-network">
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="node"></div>
+                            <div class="connections"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section id="technology" class="technology-section">
+            <div class="container">
+                <h2 class="section-title">BREAKTHROUGH<br>TECHNOLOGY</h2>
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#00f3ff" stroke-width="2" />
+                                <path d="M30,30 L70,70 M70,30 L30,70" stroke="#00f3ff" stroke-width="3"/>
+                            </svg>
+                        </div>
+                        <h3>Quantum Processing</h3>
+                        <p>Advanced quantum-inspired algorithms that exponentially increase computational efficiency</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <rect x="10" y="10" width="80" height="80" fill="none" stroke="#ff00c8" stroke-width="2" />
+                                <circle cx="50" cy="50" r="20" fill="#ff00c8" />
+                            </svg>
+                        </div>
+                        <h3>Neural Memory</h3>
+                        <p>Persistent memory system that retains context across sessions and interactions</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <polygon points="50,10 90,50 50,90 10,50" fill="none" stroke="#00ff9d" stroke-width="2" />
+                                <line x1="50" y1="10" x2="50" y2="90" stroke="#00ff9d" stroke-width="2" />
+                                <line x1="10" y1="50" x2="90" y2="50" stroke="#00ff9d" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <h3>Spatial Reasoning</h3>
+                        <p>Advanced understanding of spatial relationships and multi-dimensional concepts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities Section -->
+        <section id="capabilities" class="capabilities-section">
+            <div class="container">
+                <h2 class="section-title">UNMATCHED<br>CAPABILITIES</h2>
+                <div class="capabilities-grid">
+                    <div class="capability-item">
+                        <div class="capability-icon">📄</div>
+                        <h3>Document Analysis</h3>
+                        <p>Analyze entire books, research papers, or legal documents in a single prompt</p>
+                    </div>
+                    <div class="capability-item">
+                        <div class="capability-icon">🌐</div>
+                        <h3>Real-time Translation</h3>
+                        <p>Translate and preserve meaning across languages with perfect context retention</p>
+                    </div>
+                    <div class="capability-item">
+                        <div class="capability-icon">🔬</div>
+                        <h3>Scientific Research</h3>
+                        <p>Process and synthesize vast amounts of scientific data and literature</p>
+                    </div>
+                    <div class="capability-item">
+                        <div class="capability-icon">🎨</div>
+                        <h3>Creative Generation</h3>
+                        <p>Create coherent, complex creative works with consistent characters and plots</p>
+                    </div>
+                    <div class="capability-item">
+                        <div class="capability-icon">📊</div>
+                        <h3>Data Synthesis</h3>
+                        <p>Extract insights from large datasets while maintaining contextual relationships</p>
+                    </div>
+                    <div class="capability-item">
+                        <div class="capability-icon">💬</div>
+                        <h3>Long-form Dialogue</h3>
+                        <p>Maintain coherent conversations over extended periods with perfect recall</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demo Section -->
+        <section id="demo" class="demo-section">
+            <div class="container">
+                <h2 class="section-title">LIVE<br>DEMONSTRATION</h2>
+                <div class="demo-container">
+                    <div class="demo-iframe">
+                        <iframe src="https://embed.windy.com/embed2.html" frameborder="0"></iframe>
+                    </div>
+                    <div class="demo-controls">
+                        <div class="control-group">
+                            <label for="input-text">Enter your query:</label>
+                            <textarea id="input-text" placeholder="Ask anything... The AI will remember context up to 4 million tokens"></textarea>
+                        </div>
+                        <button class="demo-submit-btn">SUBMIT QUERY</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">GET IN<br>TOUCH</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Ready to revolutionize your workflow?</h3>
+                        <p>Join the future of artificial intelligence today. Contact us to learn how Ardent 7 can transform your business.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <strong>Email:</strong> contact@ardent7.ai
+                            </div>
+                            <div class="contact-item">
+                                <strong>Phone:</strong> +1 (555) 123-4567
+                            </div>
+                            <div class="contact-item">
+                                <strong>Address:</strong> Silicon Valley, CA
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                            <textarea placeholder="Message" rows="5" required></textarea>
+                            <button type="submit">SEND MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" width="40" height="40">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#00f3ff" stroke-width="2" />
+                                <circle cx="50" cy="50" r="35" fill="none" stroke="#ff00c8" stroke-width="2" />
+                                <circle cx="50" cy="50" r="25" fill="none" stroke="#00ff9d" stroke-width="2" />
+                                <circle cx="50" cy="50" r="15" fill="none" stroke="#ffcc00" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <span>ARDENT<span class="highlight">7</span></span>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                    <div class="copyright">
+                        © 2026 Ardent 7. All rights reserved.
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
